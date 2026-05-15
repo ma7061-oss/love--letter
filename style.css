@@ -1,0 +1,142 @@
+ *{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:#ffdce6;
+}
+
+/* الكارت */
+
+.card{
+  width:320px;
+  background:#ffd1dc;
+  padding:30px;
+  border-radius:40px;
+  text-align:center;
+  position:relative;
+  box-shadow:0 0 20px rgba(0,0,0,0.1);
+}
+
+/* الصورة */
+
+.profile{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid white;
+  margin-bottom:15px;
+}
+
+h1{
+  color:#8b004f;
+  margin-bottom:10px;
+}
+
+p{
+  color:#6d214f;
+  margin-bottom:20px;
+}
+
+input{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:15px;
+  margin-bottom:15px;
+  text-align:center;
+  font-size:18px;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:15px;
+  background:#ff6fa5;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+}
+
+button:hover{
+  transform:scale(1.03);
+}
+
+.hidden{
+  display:none;
+}
+
+/* القلوب */
+
+.heart{
+  position:absolute;
+  color:#ff4d88;
+  animation:float 6s linear infinite;
+}
+
+@keyframes float{
+
+  0%{
+    transform:translateY(100vh);
+  }
+
+  100%{
+    transform:translateY(-100vh);
+  }
+}
+/* صفحة الحب */
+
+.love-page{
+
+  width:350px;
+
+  background:#fff0f5;
+
+  padding:30px;
+
+  border-radius:30px;
+
+  text-align:center;
+
+  box-shadow:0 0 20px rgba(0,0,0,0.1);
+
+}
+
+
+.love-page h1{
+
+  color:#ff4f81;
+
+  margin-bottom:20px;
+
+}
+
+
+.love-page p{
+
+  color:#444;
+
+  font-size:20px;
+
+  line-height:1.8;
+
+  margin-bottom:20px;
+
+}
+
+
+audio{
+
+  width:100%;
+
+}
